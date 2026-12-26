@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.30.1](https://github.com/fablabnbg/inkscape-silhouette/compare/v1.30.0...v1.30.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* make the up and down buttons work in Multi Action ([b0e1935](https://github.com/fablabnbg/inkscape-silhouette/commit/b0e193508d89e5dbb91313f9fd96c44f49ee1bcd))
+* remove call to missing function with unblock_inkscape ([843f131](https://github.com/fablabnbg/inkscape-silhouette/commit/843f1310470ed69440c1709ddf4ea90019cb84bf))
+* show Multi Action errors raised before the window opens ([f8a5093](https://github.com/fablabnbg/inkscape-silhouette/commit/f8a509367c653e8d842bf1cdcff46161000221f3))
+* show Multi Action log after the window closes ([91e032f](https://github.com/fablabnbg/inkscape-silhouette/commit/91e032fbc4fec75e6b408a8bccc75064bce554c2))
+
 ## [1.30.0](https://github.com/fablabnbg/inkscape-silhouette/compare/v1.29.0...v1.30.0) (2026-12-23)
 
 
